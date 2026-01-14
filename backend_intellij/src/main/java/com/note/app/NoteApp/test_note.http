@@ -1,0 +1,7 @@
+POST http://localhost:8080/api/notes
+Content-Type: application/json
+
+{
+  "title": "Android Connection Test",
+  "content": "If I see this on my phone, the code is perfect!"
+}
